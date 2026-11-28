@@ -21,3 +21,5 @@ viz_page.html
 # Report
 report.docx
 
+# Data CSVs
+Data/*.csv
