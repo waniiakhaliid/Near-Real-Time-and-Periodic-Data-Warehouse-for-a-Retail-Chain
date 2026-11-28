@@ -1,0 +1,13 @@
+Source: Chen, D., Sain, S. L., and Guo, K. Online Retail. UCI Machine Learning Repository.
+        https://archive.ics.uci.edu/dataset/352/online+retail
+Downloaded: 2026-11-09
+Cleaning rules: quantity > 0, unit_price > 0, customer_id present, drop invoices starting with C.
+Transactions before cleaning: 541909
+Transactions after cleaning:  397884
+sales_mode rule: int(MD5(transaction_id)[:8],16) % 10 -> 0..6 Online, 7..9 Periodic.
+store_id (periodic) = 2 + (int(MD5(transaction_id)[:8],16) % 4); online = 1.
+Online transactions:   278740
+Periodic transactions: 119144
+Periodic groups: 48; smallest = 2482, largest = 2483
+Customer master tuples: 4338 (9 partitions of 500)
+Product master tuples:  3665 (8 partitions of 500)

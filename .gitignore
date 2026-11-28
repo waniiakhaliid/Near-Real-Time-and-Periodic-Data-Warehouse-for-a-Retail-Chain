@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# Raw data and Excel files
+*.xlsx
+*.xls
+
+# Visualisation files
+viz_main.py
+viz_page.html
+
+# Report
+report.docx
+
